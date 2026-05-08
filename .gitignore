@@ -1,0 +1,13 @@
+# 日程数据文件（用户数据，不提交）
+schedule.dat
+
+# 编译产物
+*.exe
+*.obj
+*.o
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
